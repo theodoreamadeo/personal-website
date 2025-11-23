@@ -1,8 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { ArrowUpRight, Award, Code, Mail, MessageSquare } from 'lucide-react';
-import Link from 'next/link';
+import { Award, Code, Mail, MessageSquare } from 'lucide-react';
 import React from 'react';
 
 interface ChatLandingProps {
@@ -11,8 +10,6 @@ interface ChatLandingProps {
 }
 
 const ChatLanding: React.FC<ChatLandingProps> = ({
-  submitQuery,
-  hasReachedLimit = false,
 }) => {
   // Suggested questions that the user can click on
   const suggestedQuestions = [

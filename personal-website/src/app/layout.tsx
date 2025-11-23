@@ -18,7 +18,8 @@ export const metadata: Metadata = {
   description:
     'Interactive portfolio with an AI-powered Memoji that answers questions about me, my skills, and my experience',
   keywords: [
-    'Toukoum',
+    'Theodore',
+    'Atmadja',
     'Portfolio',
     'Developer',
     'AI',
@@ -29,39 +30,6 @@ export const metadata: Metadata = {
     'Next.js',
     'React',
   ],
-  // authors: [
-  //   {
-  //     name: 'Toukoum',
-  //     url: 'https://toukoum.fr',
-  //   },
-  // ],
-  // creator: 'Toukoum',
-  // openGraph: {
-  //   type: 'website',
-  //   locale: 'en_US',
-  //   url: 'https://toukoum.fr',
-  //   title: 'Toukoum Portfolio',
-  //   description:
-  //     'Interactive portfolio with an AI-powered Memoji that answers questions about me',
-  //   siteName: 'Toukoum Portfolio',
-  // },
-  // twitter: {
-  //   card: 'summary_large_image',
-  //   title: 'Toukoum Portfolio',
-  //   description:
-  //     'Interactive portfolio with an AI-powered Memoji that answers questions about me',
-  //   creator: '@toukoum',
-  // },
-  // icons: {
-  //   icon: [
-  //     {
-  //       url: '/favicon.svg',
-  //       sizes: 'any',
-  //     },
-  //   ],
-  //   shortcut: '/favicon.svg?v=2',
-  //   apple: '/apple-touch-icon.svg?v=2',
-  // },
 };
 
 export default function RootLayout({
@@ -77,13 +45,6 @@ export default function RootLayout({
           content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
         />
         <link rel="icon" href="/favicon.svg" sizes="any" />
-        {/* <Script
-          defer
-          data-website-id="68e067ba369b1b7f1f096056"
-          data-domain="toukoum.fr"
-          data-allow-localhost="true"
-          src="https://datafa.st/js/script.js"
-        ></Script> */}
       </head>
       <body
         className={cn(

@@ -49,7 +49,11 @@ export default function Home() {
     visible: {
       opacity: 1,
       y: 0,
-      transition: { type: 'ease', duration: 0.8 },
+      transition: { 
+        type: 'tween', 
+        duration: 0.8,
+        ease: 'easeOut'
+      },
     },
   };
   const bottomElementVariants = {
@@ -57,7 +61,12 @@ export default function Home() {
     visible: {
       opacity: 1,
       y: 0,
-      transition: { type: 'ease', duration: 0.8, delay: 0.2 },
+      transition: { 
+        type: 'tween', 
+        duration: 0.8, 
+        delay: 0.2,
+        ease: 'easeOut'
+      },
     },
   };
 
