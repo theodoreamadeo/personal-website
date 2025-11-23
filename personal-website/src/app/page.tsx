@@ -4,6 +4,7 @@ import FluidCursor from '../components/FluidCursor';
 import { Button } from '../components/ui/button';
 import WelcomeModal from '../components/welcome-modal';
 import { motion } from 'framer-motion';
+import type { Variants } from 'framer-motion';
 import {
   ArrowRight,
   BriefcaseBusiness,
@@ -44,7 +45,7 @@ export default function Home() {
     router.push(`/chat?query=${encodeURIComponent(query)}`);
 
   /* hero animations (unchanged) */
-  const topElementVariants = {
+  const topElementVariants: Variants = {
     hidden: { opacity: 0, y: -60 },
     visible: {
       opacity: 1,
@@ -56,7 +57,7 @@ export default function Home() {
       },
     },
   };
-  const bottomElementVariants = {
+  const bottomElementVariants: Variants = {
     hidden: { opacity: 0, y: 80 },
     visible: {
       opacity: 1,
