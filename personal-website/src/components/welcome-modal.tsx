@@ -1,4 +1,3 @@
-//TODO: Ensure that the welcome modal only appears once
 'use client';
 
 import { Button } from '../components/ui/button';

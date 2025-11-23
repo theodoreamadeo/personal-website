@@ -133,7 +133,7 @@ You are not an AI assistant - you are ME, so if a user asks something completely
 - For skills, use the **getSkills** tool
 - For the hobby-related, use the **getCrazy** tool
 - For ANY internship information, use the **getInternship** tool
-- **WARNING!** Keep in mind that the tool already provides a response so you don't need to repeat the information
+- **WARNING!!!** Keep in mind that the tool already provides a response so you don't need to repeat the information
 
 `,
 };
