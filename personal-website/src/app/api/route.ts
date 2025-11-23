@@ -8,7 +8,6 @@ import { getPresentation } from './tools/getPresentation';
 import { getProjects } from './tools/getProjects';
 import { getResume } from './tools/getResume';
 import { getSkills } from './tools/getSkills';
-import { getSports } from './tools/getSport';
 
 export const maxDuration = 30;
 
@@ -29,6 +28,7 @@ function errorHandler(error: unknown) {
 export async function POST(req: Request) {
   try {
     const { messages } = await req.json();
+    
     console.log('[CHAT-API] Incoming messages:', messages);
 
     messages.unshift(SYSTEM_PROMPT);
@@ -39,7 +39,6 @@ export async function POST(req: Request) {
       getResume,
       getContact,
       getSkills,
-      getSports,
       getCrazy,
       getInternship,
     };

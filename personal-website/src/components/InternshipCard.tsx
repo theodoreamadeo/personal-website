@@ -1,5 +1,3 @@
-// TODO: need to see the function of this component
-
 'use client';
 
 import { motion } from 'framer-motion';
@@ -20,22 +18,22 @@ const InternshipCard = () => {
       className="bg-accent mx-auto mt-8 w-full max-w-4xl rounded-3xl px-6 py-8 font-sans sm:px-10 md:px-16 md:py-12"
     >
       {/* Header */}
-      <div className="mb-6 flex flex-col items-center sm:flex-row sm:items-center sm:justify-between">
+      <div className="mb-5 flex flex-col items-center sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-center gap-4">
-          {/* Avatar placeholder */}
+          {/* Avatar */}
           <div className="bg-muted h-16 w-16 overflow-hidden rounded-full shadow-md">
             <img
-              src="/avatar-raphael.jpg"
-              alt="Raphael's avatar"
+              src="/profile-picture.png"
+              alt="Profile Picture"
               className="h-full w-full object-cover"
             />
           </div>
           <div>
             <h2 className="text-foreground text-2xl font-semibold">
-              Raphael Giraud
+              Theodore Amadeo Argasetya Atmadja
             </h2>
-            <p className="text-muted-foreground text-sm">
-              Intership Application
+            <p className="mt-1 text-muted-foreground text-sm">
+              Software Engineer Intern - Summer 2026 Application
             </p>
           </div>
         </div>
@@ -53,22 +51,23 @@ const InternshipCard = () => {
       </div>
 
       {/* Internship Info */}
-      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+      <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2">
         <div className="flex items-start gap-3">
           <CalendarDays className="mt-1 h-5 w-5 text-blue-500" />
           <div>
             <p className="text-foreground text-sm font-medium">Duration</p>
             <p className="text-muted-foreground text-sm">
-              6 months – starting September 2025 (fall 2025)
+              3 months – starting May 2026 (Summer 2026)
             </p>
           </div>
         </div>
+
         <div className="flex items-start gap-3">
           <Globe className="mt-1 h-5 w-5 text-green-500" />
           <div>
             <p className="text-foreground text-sm font-medium">Location</p>
             <p className="text-muted-foreground text-sm">
-              Preferably San Francisco 🇺🇸
+              Preferably Singapore
             </p>
           </div>
         </div>
@@ -80,22 +79,23 @@ const InternshipCard = () => {
             <p className="text-foreground text-sm font-medium">Tech stack</p>
             <div className="text-muted-foreground grid grid-cols-1 gap-y-1 text-sm sm:grid-cols-2">
               <ul className="decoration-none list-disc pl-4">
-                <li>Python, Next.js, TypeScript, Tailwind CSS</li>
-                <li>Vercel AI SDK, Supabase, Prisma</li>
-                <li>OpenAI, Mistral, Claude, Whisper</li>
-                <li>Prompt engineering, fine-tuning</li>
+                <li>Python, TypeScript, JavaScript, C, C++, Java</li>
+                <li>FastAPI, Flask, Next.js, Tailwind CSS</li>
+                <li>Docker, AWS, Git</li>
+                <li>SQL, PostgreSQL, MySQL, MongoDB</li>
               </ul>
+
               <ul className="list-disc pl-4">
-                <li>Weaviate, Pinecone, vector DBs</li>
-                <li>Hugging Face Transformers</li>
-                <li>Tool routing, calling, RAG</li>
-                <li>Hackathons + AI agent workflows</li>
+                <li>LangChain, TensorFlow, PyTorch</li>
+                <li>Prisma, SQLAlchemy ORM</li>
+                <li>Pandas, NumPy, Matplotlib, Scikit-learn</li>
+                <li>RAG, LLM pipelines, chatbots</li>
                 <li>
                   <a
-                    href="/chat?query=What%20are%20your%20skills%3F%20Give%20me%20a%20list%20of%20your%20soft%20and%20hard%20skills."
+                    href="/chat?query=Show%20me%20your%20full%20technical%20skill%20set."
                     className="cursor-pointer items-center text-blue-500 underline"
                   >
-                    See more
+                    View full skills
                   </a>
                 </li>
               </ul>
@@ -109,26 +109,30 @@ const InternshipCard = () => {
         <p className="text-foreground mb-2 text-lg font-semibold">
           What I bring
         </p>
-        <p className="text-foreground text-sm">
-          Real-world AI dev experience from Lighton (MCP, secure GPTs, RAG
-          pipelines). <br /> 3x hackathon wins (ETH Oxford, Paris Blockchain
-          Week, Colosseum Breakout on Solana). <br /> I ship fast, and love
-          building useful things that actually work.
+        <p className="text-foreground text-justify text-sm">
+          • Real-world software engineering and AI development experience at
+          Infineon, where I built automation systems, Webex recovery bots,
+          digitized 1,500+ audit records, and developed LLM-powered tools to
+          support production engineering. <br /> • I also created NTU Match, a
+          Telegram matchmaking platform with 4.2k+ users, contributed to
+          A*STAR’s financial document RAG research, and built full-stack ML
+          prototypes across multiple engineering projects.
         </p>
       </div>
 
       {/* Goal */}
-      <div className="mt-8">
+      <div className="mt-5">
         <p className="text-foreground mb-2 text-lg font-semibold">Goal</p>
-        <p className="text-foreground text-sm">
-          Join a bold, innovative team building AI-powered tools that matter. I
-          want to improve fast, contribute hard, and leave a mark. I’m fast,
-          flexible, and HUNGRYYYYY 🔥
+        <p className="text-foreground text-justify text-sm">
+          I aim to join a team building impactful AI systems, backend
+          infrastructure, or automation tools. I enjoy shipping fast, solving
+          difficult engineering problems, and contributing to products that make
+          real workflows more intelligent and efficient.
         </p>
       </div>
 
       {/* Contact button */}
-      <div className="mt-10 flex justify-center">
+      <div className="mt-5 flex justify-center">
         <button
           onClick={openMail}
           className="cursor-pointer rounded-full bg-black px-6 py-3 font-semibold text-white transition-colors duration-300 hover:bg-zinc-800"

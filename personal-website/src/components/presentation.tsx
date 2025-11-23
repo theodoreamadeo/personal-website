@@ -11,8 +11,8 @@ export function Presentation() {
     age: '19 years old (2006)',
     location: 'Singapore',
     description:
-      "Salut à tous 👋\nI'm Theodore Atmadja also known as Theo. I'm a mechanical engineer specializing in Intelligence Manufacturing at NTU Singapore. Currently, I'm working at Infineon Technologies in Singapore as a Software Engineer. I’m driven by a deep interest in AI, automation, and creating impactful software solutions.",
-    src: '/profile-picture.jpg',
+      "Salut à tous 👋\nWelcome to my personal portfolio. Currently, I'm working at Infineon Technologies in Singapore as a Software Engineer Intern. I'm driven by a deep interest in AI, automation, and creating impactful software solutions.",
+    src: '/profile-picture.png',
   };
 
   // Animation variants for text elements

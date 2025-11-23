@@ -9,331 +9,157 @@ import { url } from 'inspector';
 // Enhanced project content array with all projects
 const PROJECT_CONTENT = [
   {
-    title: 'Synto',
+    title: 'SUITS - Smart Unified Intelligent Technology for Style',
     description:
-      'Synto is an AI-powered interface that transforms complex blockchain interactions into simple, natural language commands. Whether you want to send tokens, stake assets, swap coins, or even create NFTs or liquidity pools, just tell Synto what to do — no manual wallet interactions, no technical jargon. One of my biggest projects yet',
+      'SUITS is an AI-powered fashion recommendation system that evaluates a user’s skin tone, gender, and occasion to generate personalized clothing suggestions. It was built as a full-stack solution integrating a Python backend, a TypeScript/Next.js frontend, and Arduino-based hardware for LED visual feedback. The system leverages advanced machine learning models for image analysis and natural language processing to deliver accurate and context-aware fashion advice. SUITS aims to revolutionize the way individuals select their outfits by providing tailored recommendations that enhance personal style and confidence.',
     techStack: [
-      'Next.js',
-      'TailwindCSS',
-      'Web3.js',
-      'shadcn-ui',
       'TypeScript',
-      'Phantom Wallet',
-      'OpenAI API',
-      'Vercel AI SDK',
-      'Solana Agent kit',
-      'Neon',
-      'Prisma'
+      'Tailwind CSS',
+      'Next.js',
+      'Python',
+      'FastAPI',
+      'Arduino',
+      'PostgreSQL',
+      'SQLAlchemy',
     ],
-    date: '2025',
     links: [
-      {
-        name: 'website',
-        url: 'https://synto.fun',
-      },
-      {
-        name: 'Launch Video',
-        url: 'https://www.youtube.com/watch?v=4QUE2KgKDUw',
-      },
-      {
-        name: 'X',
-        url: 'https://x.com/chainSynto',
-      },
-      {
-        name: 'Technical Video',
-        url: 'https://www.youtube.com/watch?v=1CjBLKPUwtA&feature=youtu.be',
-      },
-      {
-        name: 'Pitch Deck',
-        url: 'https://drive.google.com/file/d/1B3m44mEgv81rJHfjNfTKi147yX4raQed/view?usp=sharing',
-      },
-      {
-        name: 'Usage tutorial',
-        url: 'https://www.youtube.com/watch?v=PRu1cfvT2bA',
-      }
-    ],
-    images: [
-      {
-        src: '/synto1.png',
-        alt: 'Synto landing page',
-      },
-      {
-        src: '/synto2.png',
-        alt: 'Synto chat interface',
-      },
-      {
-        src: '/synto3.png',
-        alt: 'Synto chat interface',
-      },
-      {
-        src: '/synto4.png',
-        alt: 'Synto chat interface',
-      },
-      {
-        src: '/synto5.png',
-        alt: 'Synto chat interface',
-      },
-      {
-        src: '/synto6.png',
-        alt: 'Synto chat interface',
-      },
-    ],
-  },
-  {
-    title: 'Rrate',
-    description:
-      "Rrate is a fun website to allow user to compare his salary with the richest people in the world. Try it now it's online!",
-    techStack: ['Html', 'Css', 'Javascript'],
-    date: '2024',
-    links: [
-      {
-        name: 'website',
-        url: 'https://rrate.app',
-      },
       {
         name: 'github',
-        url: 'https://github.com/toukoum/Rrate',
+        url: 'https://github.com/theodoreamadeo/suits',
       },
     ],
+    date: 'Apr - May 2025',
     images: [
       {
-        src: '/rrate1.png',
-        alt: 'Rrate landing page',
+        src: '/suits-1.jpg',
+        alt: 'Pitching SUITS to judges',
       },
       {
-        src: '/rrate2.png',
-        alt: 'Rrate comparison page',
+        src: '/suits-2.jpg',
+        alt: 'Presenting to the audience',
       },
       {
-        src: '/rrate3.png',
-        alt: 'Rrate comparison page',
+        src: '/suits-4.jpg',
+        alt: 'Demonstrating the hardware component of SUITS',
+      },
+      {
+        src: '/suits-5.jpg',
+        alt: 'Demonstrating the hardware component of SUITS (2)',
+      },
+      {
+        src: '/suits-6.jpg',
+        alt: 'Demonstrating the hardware component of SUITS (3)',
+      },
+      {
+        src: '/suits-7.jpg',
+        alt: 'Team Photo',
       },
     ],
   },
   {
-    title: 'Defai',
+    title: 'English Financial Summarization',
     description:
-      "We Win ETHOXford hackathon by building DEFAI. DEFAI stands for Decentralized Finance Artificial Intelligence. It's an AI-powered chat interface that simplifies on-chain operations on the Avalanche blockchain by allowing users to interact using natural language. This makes complex DeFi operations accessible even for those with limited technical expertise.",
-    techStack: [
-      'Next.js',
-      'TailwindCSS',
-      'shadcn-ui',
-      'Vercel AI SDK',
-      'TypeScript',
-    ],
-    date: '2025',
+      "Working with A*STAR Research, this project automates the process of analyzing and comparing company annual reports across multiple fiscal years. It converts PDF annual reports to markdown format, then uses AI language models to generate comprehensive comparative financial analysis reports following a structured format. The system is designed to handle large documents efficiently, ensuring accurate extraction and summarization of key financial data. This tool aims to streamline financial analysis for investors, analysts, and business professionals by providing clear, concise, and insightful reports derived from complex annual reports.",
+    techStack: ['Python'],
+    date: 'Sep - Nov 2025',
     links: [
-      {
-        name: 'website',
-        url: 'https://dorahacks.io/buidl/22605',
-      },
       {
         name: 'github',
-        url: 'https://github.com/toukoum/DEFAI',
-      },
-      {
-        name: 'LinkedIn',
-        url: 'https://www.linkedin.com/feed/update/urn:li:activity:7299337190151483392/',
-      },
-      {
-        name: 'Youtube Video',
-        url: 'https://www.youtube.com/watch?v=N9O7los4-ng&t=34s&ab_channel=Toukoum',
-      }
-    ],
-    images: [
-      {
-        src: '/defai1.png',
-        alt: 'Landing Page of Defai',
-      },
-      {
-        src: '/defai2.png',
-        alt: 'Confirmation popup of Defai',
-      },
-      {
-        src: '/defai3.png',
-        alt: 'Chatbot of Defai',
-      },
-      {
-        src: '/defai4.jpeg',
-        alt: 'Winner team',
+        url: 'https://github.com/theodoreamadeo/english-financial-summarization',
       },
     ],
   },
   {
-    title: 'Fitgear',
+    title: 'Sort-IQ Waste Classifier',
     description:
-      'Won the Gotta Go Hack IA by building Fitgear, a virtual voice seller accessible by QR code to improve the ratio between customers and sellers. Created an AI pipeline with API calls and a RAG system for natural language interactions.',
-    techStack: ['Next.js', 'TailwindCSS', 'OpenAI API', 'Langchain'],
-    date: '2024',
-    links: [
-      {
-        name: 'Linkedin',
-        url: 'https://www.linkedin.com/posts/raphael-giraud-60939519a_hackathon-innovation-sporttech-activity-7210399263774674946-qSXq?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAC6vwikBVSEkS7XWktWS7y6GR3GHwAlKslc',
-      },
-    ],
-    images: [
-      {
-        src: '/fitgear2.png',
-        alt: 'Fitgear chatbot',
-      },
-      {
-        src: '/fitgear1.png',
-        alt: 'Fitgear landing page',
-      },
-    ],
-  },
-  {
-    title: 'Datai',
-    description:
-      "DATAI is an AI-powered agent that lets non-technical users query a database using natural language without writing SQL. Built using Next.js, TailwindCSS, shadcn-ui, and Anthropic's Claude API, this project focuses on simplicity, speed, and user-friendly design.",
+      "Sort-IQ Waste Classifier is an AI-powered waste classification system built during a 36-hour hackathon. The system helps users properly categorize waste items for better waste management and recycling practices. It utilizes a machine learning model trained on a diverse dataset of waste images to accurately identify and classify various types of waste, such as recyclables, compostables, and landfill items. The project includes a user-friendly interface that allows users to upload images of waste items and receive instant classification results. Sort-IQ aims to promote environmental sustainability by educating users on proper waste disposal and encouraging responsible waste management habits.",
     techStack: [
-      'Next.js',
-      'TailwindCSS',
-      'shadcn-ui',
-      'Claude API',
       'TypeScript',
+      'Tailwind CSS',
+      'Next.js',
+      'YOLOv8',
+      'TensorFlow',
+      'FastAPI'
     ],
-    date: '2024',
+    date: ' Feb 2025',
     links: [
       {
-        name: 'GitHub',
-        url: 'https://github.com/toukoum/datai',
+        name: 'github',
+        url: 'https://github.com/theodoreamadeo/sort-iq',
       },
-      {
-        name: 'Youtube Video Demo',
-        url: 'https://youtu.be/iE0RXjdbQsw',
-      }
     ],
     images: [
       {
-        src: '/datai1.png',
-        alt: 'Datai landing page',
+        src: '/sortiq-1.jpg',
+        alt: 'Main UI of Sort-IQ Waste Classifier',
       },
       {
-        src: '/datai2.png',
-        alt: 'Datai chatbot',
+        src: '/sortiq-2.jpg',
+        alt: 'Inplace annotation',
       },
       {
-        src: '/datai3.png',
-        alt: 'Datai chatbot',
-      },
-      {
-        src: '/datai4.png',
-        alt: 'Datai chatbot',
+        src: '/sortiq-3.jpg',
+        alt: 'Results page showing classification',
       }
     ],
   },
   {
-    title: '3d Pong Game',
+    title: 'Rest and Ride',
     description:
-      "Transcendance is the final project of my 42 cursus. It's a 3D pong game with multiplayer capabilities, user authentication, and real-time gameplay. We had to do everything from scratch, so it was pretty challenging and we learned a lot.",
-    techStack: ['Django', 'Python', 'JavaScript', 'Websockets', 'PostgreSQL', 'Docker', 'Nginx', 'Web3', 'Solidity'],
-    date: '2023',
+      'In this project, we created an AI-powered prototype for solving elders mobility issues in bus stop. Our solution includes an automated seating system that detects when an elder is waiting for the bus and provides a comfortable seat. Other than that, we also developed an automated roof that extends when it detects rain, providing shelter for waiting passengers. The system uses computer vision to identify elders and weather conditions, ensuring a responsive and user-friendly experience. This project aims to enhance the comfort and convenience of public transportation for elderly individuals.',
+    techStack: [
+      'Arduino IDE'
+    ],
+    date: 'Oct - Nov 2024',
     links: [
       {
-        name: 'GitHub',
-        url: 'https://github.com/toukoum/Transcendance',
+        name: 'github',
+        url: 'https://github.com/theodoreamadeo/rest_and_ride',
       },
     ],
     images: [
       {
-        src: '/trans1.png',
-        alt: 'Transcendance landing page',
+        src: '/restandride-1.jpg',
+        alt: 'Team photo',
       },
       {
-        src: '/trans2.png',
-        alt: 'Transcendance game',
+        src: '/restandride-2.jpg',
+        alt: 'Automated seating system',
       },
       {
-        src: '/trans3.png',
-        alt: 'Transcendance game',
-      },
-      {
-        src: '/trans4.png',
-        alt: 'Transcendance game',
-      },
-      {
-        src: '/trans5.png',
-        alt: 'Transcendance game',
-      },
-      {
-        src: '/trans6.png',
-        alt: 'Transcendance game',
-      }
-
-    ],
-  },
-  {
-    title: 'Minishell',
-    description:
-      "Minishell is a project that aims to create a simple shell. It's a great introduction to process creation and management in C, offering fundamental Unix command-line functionality. This was a very challenging project, but I learned a lot from it.",
-    techStack: ['C', 'Unix', 'Bash'],
-    date: '2023',
-    links: [
-      {
-        name: 'GitHub',
-        url: 'https://github.com/toukoum/Michelle-42',
-      },
-    ],
-    images: [
-      {
-        src: '/minishell1.png',
-        alt: 'Minishell landing page',
+        src: '/restandride-3.jpg',
+        alt: 'Automated roof system',
       }
     ],
   },
   {
-    title: 'YouBot',
+    title: 'Tennis Match Predictor',
     description:
-      'YouBot is a Python Bot that Scrapes Videos from Pexels, adds a random song from a Songs Folder, then auto-uploads the videos to your YouTube Channel for continuous content generation.',
-    techStack: ['Python', 'YouTube API', 'Pexels API'],
-    date: '2022',
+      "In professional tennis, predicting match outcomes can provide valuable insights for players, coaches, and sports analysts. However, the influence of different performance metrics—such as serve success, age, and ranking—on match results is complex and not fully understood. This dataset offers a comprehensive view of these variables across numerous matches, presenting an opportunity to identify patterns that determine a player’s likelihood of winning.",
+    techStack: [
+      'Python'
+    ],
+    date: 'Oct - Nov 2024',
     links: [
       {
-        name: "YouTube Video",
-        url: "https://youtu.be/vp1v5mBG7rA "
-      },
-      {
-        name: 'GitHub',
-        url: 'https://github.com/toukoum/YouBot',
+        name: 'github',
+        url: 'https://github.com/theodoreamadeo/tennis_match_prediction',
       }
-    ],
-    images: [
-      {
-        src: '/youbot1.jpg',
-        alt: 'Youbot landing page',
-      },
-      {
-        src: '/youbot2.png',
-        alt: 'Youbot chatbot',
-      },
     ],
   },
   {
-    title: 'Old Portfolio',
+    title: 'NTU Match',
     description:
-      'My previous traditional portfolio built with vanilla HTML, CSS and JS with GSAP animations for a smooth and interactive user experience.',
-    techStack: ['HTML', 'CSS', 'JavaScript', 'GSAP'],
-    date: '2022',
+      "NTU Match is an innovative Telegram bot designed to connect NTU students based on shared interests and preferences. By leveraging a comprehensive questionnaire, the bot gathers information about users' hobbies, study habits, and social preferences. Using this data, NTU Match employs advanced matching algorithms to suggest potential friends or study partners within the NTU community. The bot provides a seamless and interactive experience, allowing users to easily find and connect with like-minded individuals. NTU Match aims to foster a sense of community and enhance the social experience for students at NTU.",
+    techStack: [
+      'Python'
+    ],
+    date: 'Aug 2025 - Present',
     links: [
       {
-        name: 'Website',
-        url: 'https://toukoum.github.io/oldPortfolio/',
+        name: 'Telegram ID',
+        url: 'https://t.me/ntumatcha_bot',
       },
-      {
-        name: 'GitHub',
-        url: 'https://github.com/toukoum/portfolio',
-      },
-    ],
-    images: [
-      {
-        src: '/oldport1.png',
-        alt: 'Old Portfolio landing page',
-      },
-      {
-        src: '/oldport2.png',
-        alt: 'Old Portfolio projects',
-      }
     ],
   },
 ];
@@ -365,7 +191,7 @@ const ProjectContent = ({ project }: { project: ProjectProps }) => {
             <span>{projectData.date}</span>
           </div>
 
-          <p className="text-secondary-foreground font-sans text-base leading-relaxed md:text-lg">
+          <p className="text-secondary-foreground font-sans text-justify text-base leading-relaxed md:text-lg">
             {projectData.description}
           </p>
 
@@ -442,57 +268,39 @@ const ProjectContent = ({ project }: { project: ProjectProps }) => {
 // Main data export with updated content
 export const data = [
   {
-    category: 'Startup Project',
-    title: 'Synto',
-    src: '/syntopreview.png',
-    content: <ProjectContent project={{ title: 'Synto' }} />,
+    category: 'Personal Project',
+    title: 'NTU Match',
+    src: '/ntumatch.jpg',
+    content: <ProjectContent project={{ title: 'NTU Match' }} />,
   },
   {
-    category: 'Fun Tool',
-    title: 'Rrate',
-    src: '/ratepreview.png',
-    content: <ProjectContent project={{ title: 'Rrate' }} />,
+    category: 'Academic Project',
+    title: 'SUITS',
+    src: '/main-logo.png',
+    content: <ProjectContent project={{ title: 'SUITS - Smart Unified Intelligent Technology for Style' }} />,
   },
   {
-    category: 'Hackathon Winner',
-    title: 'Defai',
-    src: '/defaipreview.png',
-    content: <ProjectContent project={{ title: 'Defai' }} />,
+    category: 'Personal Project',
+    title: 'Financial Report Summarization',
+    src: '/astar.jpg',
+    content: <ProjectContent project={{ title: 'English Financial Summarization' }} />,
   },
   {
-    category: 'Hackathon Winner',
-    title: 'Fitgear',
-    src: '/fitgearpreview.png',
-    content: <ProjectContent project={{ title: 'Fitgear' }} />,
+    category: 'Personal Project',
+    title: 'Sort-IQ Waste Classifier',
+    src: '/sortiq.jpg',
+    content: <ProjectContent project={{ title: 'Sort-IQ Waste Classifier' }} />,
   },
   {
-    category: 'Business Intelligence',
-    title: 'Datai',
-    src: '/dataipreview.png',
-    content: <ProjectContent project={{ title: 'Datai' }} />,
+    category: 'Academic Project',
+    title: 'Rest and Ride',
+    src: '/restandride.png',
+    content: <ProjectContent project={{ title: 'Rest and Ride' }} />,
   },
   {
-    category: '42 Project',
-    title: '3d Pong Game',
-    src: '/transcendancepreview.png',
-    content: <ProjectContent project={{ title: '3d Pong Game' }} />,
-  },
-  {
-    category: '42 Project',
-    title: 'Minishell',
-    src: '/minishellpreview.png',
-    content: <ProjectContent project={{ title: 'Minishell' }} />,
-  },
-  {
-    category: 'Automation',
-    title: 'YouBot',
-    src: '/youbotpreview.png',
-    content: <ProjectContent project={{ title: 'YouBot' }} />,
-  },
-  {
-    category: 'Web Development',
-    title: 'Old Portfolio',
-    src: '/oldportfoliopreview.png',
-    content: <ProjectContent project={{ title: 'Old Portfolio' }} />,
+    category: 'Academic Project',
+    title: 'Tennis Match Predictor',
+    src: '/tennis.png',
+    content: <ProjectContent project={{ title: 'Tennis Match Predictor' }} />,
   },
 ];
